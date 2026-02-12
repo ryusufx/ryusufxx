@@ -54,7 +54,7 @@
 
 ### 📫 Contact
 - GitHub: https://github.com/ryusufx
-- Web: https://revowheels.id
+- Web: https://ryusuf.com https://revowheels.id
 
 ---
 
